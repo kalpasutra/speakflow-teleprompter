@@ -1,15 +1,13 @@
 # SpeakFlow
 
-An installable teleprompter for camera-facing speaking practice on mobile and desktop.
+A private, installable teleprompter for camera-facing speaking practice on mobile and desktop.
 
-## Using SpeakFlow
+Open [SpeakFlow](https://kalpasutra.github.io/speakflow-teleprompter/), paste a script and select **Start practice**.
 
-Open [SpeakFlow](https://kalpasutra.github.io/speakflow-teleprompter/), paste a script, set the reading speed and text size, and select **Start practice**.
-
-- Adjust speed while reading.
-- Pause, resume or restart as needed.
-- Hide the controls for a distraction-free reading screen. Tap the screen to reveal them.
-- Install the app from a supporting browser to use it as a progressive web app.
+- Eye-contact mode displays one short phrase in a fixed position near the camera; traditional smooth scrolling is also available.
+- Adjust speed in words per minute (default 130), font size, reading width and height before or during practice.
+- Pause, resume, restart, or drag the text to reposition it. Hide controls for a black, distraction-free screen; tap to reveal them.
+- Install through a supporting browser for offline use.
 
 ## Keyboard shortcuts
 
@@ -21,8 +19,8 @@ Open [SpeakFlow](https://kalpasutra.github.io/speakflow-teleprompter/), paste a 
 
 ## Privacy
 
-Scripts and reading preferences are stored locally in the browser. They are not uploaded to a server, and no account is required. The app has no analytics or external dependencies.
+Scripts and reading preferences are stored locally in the browser. They are not uploaded to a server, and no account is required. There are no analytics or external dependencies.
 
 ## Development and deployment
 
-This is a static HTML, CSS and JavaScript application. Serve the repository from localhost for local development. GitHub Pages deploys changes to the main branch through the included GitHub Actions workflow. The service worker provides offline support after the app has loaded successfully.
+Serve the static files from localhost for local development. GitHub Pages deploys the main branch through the included GitHub Actions workflow. The service worker supports offline use and updates without interrupting an active practice session.
